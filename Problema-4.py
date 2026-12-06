@@ -1,8 +1,3 @@
-# Curso: Fundamentos de Programación (213022) - Fase 5 Evaluación Final POA
-# Estudiante: Ricardo David Vega Villarreal
-# Problema 4: Catálogo de videoteca digital
-
-
 def contar_titulos_destacados(catalogo, umbral_calificacion, anio_limite):
     """
     Recorre la matriz del catálogo y cuenta cuántos títulos cumplen
